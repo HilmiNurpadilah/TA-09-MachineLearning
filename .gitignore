@@ -38,13 +38,6 @@ build/
 dist/
 *.egg-info/
 
-# Dataset (biar ga ke-push file besar)
-*.csv
-*.tsv
-*.xlsx
-*.xls
-*.zip
-
 # If you want to include dataset later,
 # comment out the patterns above.
 
