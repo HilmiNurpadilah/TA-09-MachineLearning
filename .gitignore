@@ -1,0 +1,70 @@
+# =========================================
+# Python general
+# =========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pickle
+*.log
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+venv.bak/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# VSCode Stuff
+.vscode/
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# Cache directories
+.cache/
+*.cache
+*.mypy_cache/
+*.pytest_cache/
+
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Dataset (biar ga ke-push file besar)
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.zip
+
+# If you want to include dataset later,
+# comment out the patterns above.
+
+# Python dotenv
+.env
+*.env
+
+# Plots / images generated
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Backup files
+*.bak
+*.old
+
+# Logs & misc
+*.out
+*.tmp
+*.temp
+*.swp
+*.swo
